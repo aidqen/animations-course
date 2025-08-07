@@ -1,9 +1,15 @@
-import Image from "next/image";
+"use client"
+import { HeightAnimation } from "@/components/heightAnimation/HeightAnimation";
+import { LoginLinkBtn } from "@/components/loginLinkBtn/LoginLinkBtn";
+import { MultiStepForm } from "@/components/MultiStepForm/MultiStepForm";
 
-export default function Home() {
+export default function page() {
+
   return (
-    <div className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20">
-
+    <div className="flex w-full h-full justify-center items-center gap-10 bg-white">
+      {/* <HeightAnimation /> */}
+      {/* <LoginLinkBtn /> */}
+      <MultiStepForm />
     </div>
-  );
+  )
 }
